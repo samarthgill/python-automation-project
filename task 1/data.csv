@@ -1,0 +1,9 @@
+user,task_type,start,duration_min
+aisha,data_cleanup,2025-10-18 09:10:12,35
+rahul,report_prep,2025-10-18 10:05:00,50
+aisha,data_entry,2025-10-18 11:20:00,20
+neha,data_cleanup,2025-10-18 09:40:00,25
+rahul,data_analysis,2025-10-18 12:00:00,60
+aisha,data_cleanup,2025-10-18 14:10:00,40
+neha,report_prep,2025-10-18 15:15:00,30
+rahul,data_entry,2025-10-18 16:30:00,15
