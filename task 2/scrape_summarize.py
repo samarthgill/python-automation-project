@@ -5,7 +5,7 @@ from bs4 import BeautifulSoup
 import google.generativeai as genai
 
 # CONFIGURATION
-API_KEY = "AIzaSyCVQZ9XHD0mHlZq7zC8at8ylAikxb90cqk"
+API_KEY = "api key"
 INPUT_FILE = "task 2/url.csv"
 OUTPUT_FILE = "task 2/result.csv"
 
