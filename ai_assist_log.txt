@@ -1,0 +1,10 @@
+
+
+Used ChatGPT (GPT-5) for:
+- Explaining assignment requirements in simple terms
+- Writing non-plagiarized Python scripts for log analysis and web summarization
+- Debugging Gemini API model configuration issues
+- Creating documentation (README.md, reflection.txt)
+- Providing guidance on GitHub setup and submission process
+
+All code was tested and formatted manually before submission.

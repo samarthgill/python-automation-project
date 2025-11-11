@@ -1,0 +1,6 @@
+
+The hardest part of this project was handling the Gemini API errors and data validation. Sometimes, the API model name was not found, which caused 404 errors. I had to debug by checking which models were supported and whether my API configuration was correct. For Task 1, handling missing and invalid data in CSV files was challenging because even one NaN or negative duration could affect the total calculations.
+
+If my script fails, I would start debugging the data loading section first — checking if the file path or column names are correct. Then, I would inspect the function where requests or AI calls are made to ensure they handle exceptions properly.
+
+This project could easily be automated using tools like n8n or LangChain. n8n could visually handle scraping, summarization, and saving results without code, while LangChain could manage the AI prompt, summarization, and model chaining with better scalability.
